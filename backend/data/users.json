@@ -1,0 +1,16 @@
+[
+  {
+    "id": "user-b1513a1c85775c79",
+    "email": "john@example.com",
+    "password": "$2b$10$pYI1pHNxRR3ecvSWYbPysuRRV08lNI6j.cs752V/o.f3qHwuiLMDK",
+    "name": "John Doe",
+    "createdAt": "2026-06-24T12:50:46.333Z"
+  },
+  {
+    "id": "user-e31f2e0fa4dd2f9e",
+    "email": "aditya209000@gmail.com",
+    "password": "$2b$10$GpOIFEdu8ODbV1tlGnhUB.1HL284Xtnj7xSggpyh6nHw1JNJYVQEy",
+    "name": "Aditya Anand",
+    "createdAt": "2026-06-24T12:59:13.386Z"
+  }
+]

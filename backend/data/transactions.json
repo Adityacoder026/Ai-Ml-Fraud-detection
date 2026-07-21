@@ -1,0 +1,41 @@
+[
+  {
+    "id": "txn-f659ee5536c8abff",
+    "userId": "user-b1513a1c85775c79",
+    "amount": 5000,
+    "merchant": "Unknown Casino",
+    "category": "shopping",
+    "hour": 3,
+    "day": 1,
+    "location": "US",
+    "isFraud": true,
+    "confidence": 0.588,
+    "createdAt": "2026-06-24T12:51:32.188Z"
+  },
+  {
+    "id": "txn-f85bec2baf56bbe7",
+    "userId": "user-e31f2e0fa4dd2f9e",
+    "amount": 100000,
+    "merchant": "Ravi",
+    "category": "travel",
+    "hour": 12,
+    "day": 4,
+    "location": "AU",
+    "isFraud": false,
+    "confidence": 0.2,
+    "createdAt": "2026-06-24T13:00:04.605Z"
+  },
+  {
+    "id": "txn-dade7b135bbc50b7",
+    "userId": "user-e31f2e0fa4dd2f9e",
+    "amount": 100000,
+    "merchant": "Ravi",
+    "category": "travel",
+    "hour": 12,
+    "day": 4,
+    "location": "AU",
+    "isFraud": false,
+    "confidence": 0.196,
+    "createdAt": "2026-06-24T13:00:11.595Z"
+  }
+]

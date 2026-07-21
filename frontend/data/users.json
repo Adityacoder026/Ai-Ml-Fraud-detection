@@ -1,0 +1,44 @@
+[
+  {
+    "id": "user-0edc386dd31e263c",
+    "email": "aditya209000@gmail.com",
+    "password": "$2b$10$l7a1JKjZ6UuI7OLxT0MsfORX8psSolN7HA4w/WIFRt05KUNx4/uT.",
+    "name": "Aditya Anand",
+    "createdAt": "2026-06-24T18:39:28.547Z"
+  },
+  {
+    "id": "user-e82974871ba1f4a5",
+    "email": "Raj20@gmail.com",
+    "password": "$2b$10$lt.xglrosVnnE6AnkWJws.hSciOj7NDFfMc/4xIjA.rt52TTDRsLK",
+    "name": "Raj Kumar",
+    "createdAt": "2026-06-24T19:18:51.226Z"
+  },
+  {
+    "id": "user-892e82ffdf94e08b",
+    "email": "abc@gmail.com",
+    "password": "$2b$10$qs9FWFGO1NoNB1h9SlsGjOu00NwT3jWgxU9FptwlrI2.4W5KqWb7u",
+    "name": "Aditya Anand",
+    "createdAt": "2026-06-25T02:56:55.613Z"
+  },
+  {
+    "id": "user-fae5ed794a79d8f5",
+    "email": "bangali@gmail.com",
+    "password": "$2b$10$.dtKgemWa35UstW/lWYwkewrpAMuM9sKj6oEaTlTRvo9SKH46byji",
+    "name": "Bangali",
+    "createdAt": "2026-06-25T06:11:08.516Z"
+  },
+  {
+    "id": "user-305e10a5c589832a",
+    "email": "Bangali12@gmail.com",
+    "password": "$2b$10$jCQPg.wzchoflwayb.plV.N.a14bFiAL2SdMQbyMYQE7FnGL7kR8W",
+    "name": "Aditya",
+    "createdAt": "2026-06-27T17:14:18.790Z"
+  },
+  {
+    "id": "user-d8e1e01489fbd1bc",
+    "email": "aditya225@gmail.com",
+    "password": "$2b$10$ppVTiGpok2XnK61dMTa2QeX2NveacXQcNqQK4oSfTT7UerQWakure",
+    "name": "Aditya",
+    "createdAt": "2026-07-18T16:03:49.412Z"
+  }
+]
